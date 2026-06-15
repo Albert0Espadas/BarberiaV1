@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Barbería</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Agenda de la Barbería</h1>
+
+    <div class="seccion">
+      <label for="fecha">Fecha:</label>
+      <input type="date" id="fecha">
+    </div>
+
+    <div class="seccion">
+      <h2>Citas del día</h2>
+      <table id="tabla-citas">
+        <thead>
+          <tr>
+            <th>Hora</th>
+            <th>Cliente</th>
+            <th>Servicio</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-citas"></tbody>
+      </table>
+    </div>
+
+    <div class="seccion">
+      <h2>Nueva cita</h2>
+      <form id="form-cita">
+        <input type="text" id="nombre" placeholder="Nombre del cliente" required>
+        <input type="tel" id="telefono" placeholder="Teléfono" required>
+        <select id="servicio" required></select>
+        <select id="horario" required></select>
+        <button type="submit">Agendar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/agenda.js"></script>
+</body>
+</html>
